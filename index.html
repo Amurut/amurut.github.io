@@ -2269,7 +2269,6 @@
                 'https://healthcare-taxation-assistant.streamlit.app/',
                 'https://github.com/Amurut/Healthcare-Taxation-Assistant',
                 'https://tavern-and-tomb.onrender.com/',
-                'https://github.com/Amurut/Dungeon_Master_AI',
                 'https://amurut.com/Learn_To_Trade/',
                 'https://github.com/Amurut/Learn_To_Trade',
                 'https://amurut.com/startup-ceo-sim-game/',
@@ -2283,6 +2282,9 @@
                 } else {
                     try {
                         const url = new URL(destination);
+                        if (url.href === 'https://amurut.github.io/Learn_To_Trade/') {
+                            url.hostname = 'amurut.com';
+                        }
                         if (approvedChatLinks.has(url.href)) href = url.href;
                     } catch {
                         // Render invalid destinations as text.

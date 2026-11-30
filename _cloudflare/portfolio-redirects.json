@@ -1,0 +1,63 @@
+{
+  "name": "Portfolio canonical URL redirects",
+  "kind": "zone",
+  "phase": "http_request_dynamic_redirect",
+  "rules": [
+    {
+      "action": "redirect",
+      "description": "Redirect /index.html to /",
+      "expression": "(http.host in {\"amurut.com\" \"www.amurut.com\"} and http.request.method in {\"GET\" \"HEAD\"} and http.request.uri.path eq \"/index.html\")",
+      "action_parameters": {
+        "from_value": {
+          "status_code": 301,
+          "target_url": {
+            "value": "https://amurut.com/"
+          },
+          "preserve_query_string": true
+        }
+      }
+    },
+    {
+      "action": "redirect",
+      "description": "Redirect /Skyroute_Planner/index.html to /Skyroute_Planner/",
+      "expression": "(http.host in {\"amurut.com\" \"www.amurut.com\"} and http.request.method in {\"GET\" \"HEAD\"} and http.request.uri.path eq \"/Skyroute_Planner/index.html\")",
+      "action_parameters": {
+        "from_value": {
+          "status_code": 301,
+          "target_url": {
+            "value": "https://amurut.com/Skyroute_Planner/"
+          },
+          "preserve_query_string": true
+        }
+      }
+    },
+    {
+      "action": "redirect",
+      "description": "Redirect /Learn_To_Trade/index.html to /Learn_To_Trade/",
+      "expression": "(http.host in {\"amurut.com\" \"www.amurut.com\"} and http.request.method in {\"GET\" \"HEAD\"} and http.request.uri.path eq \"/Learn_To_Trade/index.html\")",
+      "action_parameters": {
+        "from_value": {
+          "status_code": 301,
+          "target_url": {
+            "value": "https://amurut.com/Learn_To_Trade/"
+          },
+          "preserve_query_string": true
+        }
+      }
+    },
+    {
+      "action": "redirect",
+      "description": "Redirect /startup-ceo-sim-game/index.html to /startup-ceo-sim-game/",
+      "expression": "(http.host in {\"amurut.com\" \"www.amurut.com\"} and http.request.method in {\"GET\" \"HEAD\"} and http.request.uri.path eq \"/startup-ceo-sim-game/index.html\")",
+      "action_parameters": {
+        "from_value": {
+          "status_code": 301,
+          "target_url": {
+            "value": "https://amurut.com/startup-ceo-sim-game/"
+          },
+          "preserve_query_string": true
+        }
+      }
+    }
+  ]
+}

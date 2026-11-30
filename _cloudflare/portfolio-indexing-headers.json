@@ -1,0 +1,20 @@
+{
+  "name": "Portfolio utility indexing headers",
+  "kind": "zone",
+  "phase": "http_response_headers_transform",
+  "rules": [
+    {
+      "action": "rewrite",
+      "description": "Exclude app screens and utility files from search",
+      "expression": "(http.host eq \"amurut.com\" and (http.request.uri.path in {\"/Amurut_Mathew_Koshy_Resume.pdf\" \"/Amurut_Mathew_Koshy_Resume.docx\" \"/data.json\" \"/README.md\" \"/LICENSE\" \"/bot-api\" \"/Skyroute_Planner\" \"/Skyroute_Planner/\" \"/Learn_To_Trade\" \"/Learn_To_Trade/\" \"/startup-ceo-sim-game\" \"/startup-ceo-sim-game/\"} or starts_with(http.request.uri.path, \"/bot-api/\")))",
+      "action_parameters": {
+        "headers": {
+          "x-robots-tag": {
+            "operation": "set",
+            "value": "noindex"
+          }
+        }
+      }
+    }
+  ]
+}

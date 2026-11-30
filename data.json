@@ -6,7 +6,7 @@
   "status_stripe": "SR. PRODUCT MANAGER • AI SPECIALTY • ADP US ENTERPRISE",
   "location": "Bangalore / Hyderabad",
   "edition": "EDITION 2026",
-  "headline": "Enterprise AI Product Management & Scaled Systems Leadership",
+  "headline": "AI Product Management & Technical Product Leadership",
   "summary": "Senior Product Manager with 7+ years of cross-functional leadership spanning software engineering, business analytics, and scalable product strategy. Currently driving client onboarding and M&A automation products at ADP for the US enterprise market. Proven acumen in product vision, GTM execution, and AI/ML architectures with a dual post-graduate background (BITS Pilani M.Tech in AI/ML & IIM Nagpur MBA in Strategy).",
   "focus": "Focus: Agentic Workflows, Human-in-the-Loop AI & Enterprise FinTech",
   "social": {
@@ -218,24 +218,24 @@
   },
   "projects": [
     {
-      "case_id": "CASE // 03.1 • MULTIPLAYER GAMING",
-      "category": "GAMING",
-      "title": "Gameshub — Multiplayer Browser Arcade",
-      "thumbnail": "assets/gameshub.png",
-      "alt": "Gameshub homepage showing the room-code join form and game catalogue.",
-      "badge_left": "ROOM CODES + QR INVITES",
-      "badge_right": "REALTIME MULTIPLAYER SUPPORT",
-      "description": "A browser arcade for Bingo, Housie, Phrase Shuffle, and Brow Beat. Players enter a six-character room code on the home page to reach the right game, or join from a shared link or QR code. Phrase Shuffle restores a player’s seat after a connection drop, and Housie supports up to 50 players per room.",
+      "case_id": "CASE // 03.1 • RAG ENGINE",
+      "category": "BITS PILANI",
+      "badge_left": "CORE DISSERTATION // M.TECH",
+      "badge_right": "STATUS: VALIDATED",
+      "title": "Healthcare Taxation AI Assistant",
+      "thumbnail": "assets/healthcare-taxation-assistant.png",
+      "alt": "Healthcare Taxation Assistant user interface showing configuration sidebar and chat interface",
+      "description": "An advanced RAG-based agentic system designed to interpret complex US Federal and State healthcare tax laws. Implements HyDE (Hypothetical Document Embeddings) and Query Transformations to improve retrieval accuracy for nuanced legal queries. This serves as the core implementation of my M.Tech dissertation.",
       "tech": [
-        "React",
-        "TypeScript",
-        "Cloudflare Pages",
-        "AWS Lambda",
-        "DynamoDB",
-        "WebSockets"
+        "LlamaIndex",
+        "Streamlit",
+        "LLM-Agents",
+        "RAG",
+        "Vector Databases"
       ],
-      "link": "https://gameshub.amurut.com/",
-      "link_text": "Live App"
+      "link": "https://healthcare-taxation-assistant.streamlit.app/",
+      "link_text": "Demo (Sign-In Required)",
+      "github": "https://github.com/Amurut/Healthcare-Taxation-Assistant"
     },
     {
       "case_id": "CASE // 03.2 • AVIONICS EFB",
@@ -259,27 +259,47 @@
       "github": "https://github.com/Amurut/Skyroute_Planner"
     },
     {
-      "case_id": "CASE // 03.3 • RAG ENGINE",
-      "category": "BITS PILANI",
-      "badge_left": "CORE DISSERTATION // M.TECH",
-      "badge_right": "STATUS: VALIDATED",
-      "title": "Healthcare Taxation AI Assistant",
-      "thumbnail": "assets/healthcare-taxation-assistant.png",
-      "alt": "Healthcare Taxation Assistant user interface showing configuration sidebar and chat interface",
-      "description": "An advanced RAG-based agentic system designed to interpret complex US Federal and State healthcare tax laws. Implements HyDE (Hypothetical Document Embeddings) and Query Transformations to improve retrieval accuracy for nuanced legal queries. This serves as the core implementation of my M.Tech dissertation.",
+      "case_id": "CASE // 03.3 • QUANTITATIVE FINTECH",
+      "category": "DERIVATIVES",
+      "badge_left": "DERIVATIVES FINTECH SIMULATOR",
+      "badge_right": "HIGH PRECISION",
+      "title": "TradeLearner-Sim",
+      "thumbnail": "assets/trade-learner.png",
+      "alt": "TradeLearner Pro market dashboard with live price cards and options chains",
+      "description": "A high-fidelity trading simulator designed to teach complex financial derivatives through gamification. Features real-time OHLC candlestick charts, a functional options chain (Calls/Puts), and live P&L tracking.",
       "tech": [
-        "LlamaIndex",
-        "Streamlit",
-        "LLM-Agents",
-        "RAG",
-        "Vector Databases"
+        "React",
+        "Vite",
+        "Tailweight Charts",
+        "Framer Motion",
+        "Tailwind CSS"
       ],
-      "link": "https://healthcare-taxation-assistant.streamlit.app/",
+      "link": "https://amurut.com/Learn_To_Trade/",
       "link_text": "Live Demo",
-      "github": "https://github.com/Amurut/Healthcare-Taxation-Assistant"
+      "github": "https://github.com/Amurut/Learn_To_Trade"
     },
     {
-      "case_id": "CASE // 03.4 • AUTONOMOUS DM",
+      "case_id": "CASE // 03.4 • MULTIPLAYER GAMING",
+      "category": "GAMING",
+      "title": "Gameshub — Multiplayer Browser Arcade",
+      "thumbnail": "assets/gameshub.png",
+      "alt": "Gameshub homepage showing the room-code join form and game catalogue.",
+      "badge_left": "ROOM CODES + QR INVITES",
+      "badge_right": "REALTIME MULTIPLAYER SUPPORT",
+      "description": "A browser arcade for Bingo, Housie, Phrase Shuffle, and Brow Beat. Players enter a six-character room code on the home page to reach the right game, or join from a shared link or QR code. Phrase Shuffle restores a player’s seat after a connection drop, and Housie supports up to 50 players per room.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Cloudflare Pages",
+        "AWS Lambda",
+        "DynamoDB",
+        "WebSockets"
+      ],
+      "link": "https://gameshub.amurut.com/",
+      "link_text": "Live App"
+    },
+    {
+      "case_id": "CASE // 03.5 • AUTONOMOUS DM",
       "category": "EXPERIMENT",
       "badge_left": "AI AGENTIC WEB RPG",
       "badge_right": "MULTI-AGENT",
@@ -296,28 +316,7 @@
         "LLM Integrations"
       ],
       "link": "https://tavern-and-tomb.onrender.com",
-      "link_text": "Live Demo",
-      "github": "https://github.com/Amurut/Dungeon_Master_AI"
-    },
-    {
-      "case_id": "CASE // 03.5 • QUANTITATIVE FINTECH",
-      "category": "DERIVATIVES",
-      "badge_left": "DERIVATIVES FINTECH SIMULATOR",
-      "badge_right": "HIGH PRECISION",
-      "title": "TradeLearner-Sim",
-      "thumbnail": "assets/trade-learner.png",
-      "alt": "TradeLearner Pro market dashboard with live price cards and options chains",
-      "description": "A high-fidelity trading simulator designed to teach complex financial derivatives through gamification. Features real-time OHLC candlestick charts, a functional options chain (Calls/Puts), and live P&L tracking.",
-      "tech": [
-        "React",
-        "Vite",
-        "Tailweight Charts",
-        "Framer Motion",
-        "Tailwind CSS"
-      ],
-      "link": "https://amurut.github.io/Learn_To_Trade/",
-      "link_text": "Live Demo",
-      "github": "https://github.com/Amurut/Learn_To_Trade"
+      "link_text": "Live Demo"
     },
     {
       "title": "Startup CEO - A business simulation game",
